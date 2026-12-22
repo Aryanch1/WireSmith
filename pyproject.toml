@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wiresmith"
+version = "1.0.0"
+description = "Turn a browser HAR capture into a typed Python and TypeScript API client"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+wiresmith = "wiresmith.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wiresmith*"]
